@@ -1,5 +1,5 @@
-CREATE DATABASE datatransformer;
 
+CREATE DATABASE datatransformer;
 USE datatransformer;
 
 CREATE TABLE Customers (
